@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="/docs/assets/logo.svg" alt="Musicly logo" width="96" height="96" />
+<img src="./docs/assets/logo.svg" alt="Musicly logo" width="96" height="96" />
 
 # Musicly
 
@@ -163,7 +163,10 @@ Musicly/
 ├── docs/
 │   ├── DESIGN_TOKENS.md
 │   ├── AI_STRATEGY.md
-│   └── KEYBOARD_SHORTCUTS.md
+│   ├── KEYBOARD_SHORTCUTS.md
+│   └── assets/
+│       ├── logo.svg
+│       └── banner.svg
 ├── src/
 │   ├── main.rs              # entry point
 │   ├── lib.rs               # crate root + tracing init
