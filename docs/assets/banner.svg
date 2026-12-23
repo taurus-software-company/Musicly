@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C5CFF"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="#0A0B0F"/>
+
+  <ellipse cx="1180" cy="80" rx="440" ry="440" fill="url(#g)" opacity="0.10"/>
+  <ellipse cx="60" cy="620" rx="380" ry="380" fill="url(#g)" opacity="0.07"/>
+
+  <g transform="translate(544 140)">
+    <rect width="192" height="192" rx="44" fill="url(#g)"/>
+    <g transform="translate(32 32)">
+      <ellipse cx="51" cy="87" rx="17" ry="13" transform="rotate(-20 51 87)" fill="#FFFFFF"/>
+      <rect x="63" y="28" width="7" height="63" rx="3.5" fill="#FFFFFF"/>
+      <path d="M70 28 Q90 36 88 56 Q80 44 70 42 Z" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <text x="640" y="430" text-anchor="middle"
+        font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
+        font-size="72" font-weight="700" fill="#EEF0F6" letter-spacing="-2">Musicly</text>
+
+  <text x="640" y="486" text-anchor="middle"
+        font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
+        font-size="22" font-weight="400" fill="#8A91A5">Chord sheets, live synthesis, and AI analysis — in Rust.</text>
+</svg>
