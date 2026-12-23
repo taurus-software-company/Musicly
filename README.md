@@ -347,7 +347,7 @@ cargo test
 Musicly is released under the **MIT License**. See [LICENSE](LICENSE) for the full text.
 
 ```
-MIT License · Copyright (c) 2024 Musicly Team
+MIT License · Copyright (c) 2026 Musicly Team & TAURUS SOFTWARE
 ```
 
 ---
