@@ -27,4 +27,8 @@
   <text x="640" y="486" text-anchor="middle"
         font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
         font-size="22" font-weight="400" fill="#8A91A5">Chord sheets, live synthesis, and AI analysis — in Rust.</text>
+<<<<<<< HEAD
 </svg>
+=======
+</svg>
+>>>>>>> d08259e (Added: Submodule for Wiki & other files)

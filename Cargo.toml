@@ -1,0 +1,18 @@
+[package]
+name = "musicly"
+version = "1.0.0"
+edition = "2026"
+
+[dependencies]
+# Add dependencies here as we progress, e.g., dioxus, rodio
+
+[dev-dependencies]
+# Add development dependencies here
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = 'abort'
+strip = true
+debug = false
