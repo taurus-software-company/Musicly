@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="./docs/assets/banner.png" alt="Musicly logo" width="96" height="96" />
+<img src="./docs/assets/banner.png" alt="Musicly logo" width="1080" height="480" />
 
-# Musicly
 
 **A chord-sheet and tab platform for musicians — with live chord synthesis and an AI analysis layer.**
 
-[![CI](https://github.com/taurus-software-company/Musicly/actions/workflows/ci.yml/badge.svg)](https://github.com/taurus-software-company/Musicly/actions/workflows/ci.yml)
+[![CI](https://github.com/taurus-software-company/Musicly/actions/workflows/ci.yml/CI.svg)](https://github.com/taurus-software-company/Musicly/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-7C5CFF.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-1.75%2B-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![Dioxus](https://img.shields.io/badge/Dioxus-0.6-00D4FF)](https://dioxuslabs.com/)
